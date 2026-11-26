@@ -1,0 +1,16 @@
+{
+    "schema_version": "v1",
+    "name_for_human": "crypto-market-data-ts",
+    "name_for_model": "crypto_market_data_ts",
+    "description_for_human": "A zero-dependency TypeScript client for CoinGecko, DeFiLlama and alternative.me data (prices, global stats, DeFi TVL, Fear and Greed Index) with caching and rate limiting. Install from npm as @nirholas/crypto-market-data.",
+    "description_for_model": "A zero-dependency TypeScript client for CoinGecko, DeFiLlama and alternative.me data (prices, global stats, DeFi TVL, Fear and Greed Index) with caching and rate limiting. Install from npm as @nirholas/crypto-market-data. Methods return cached data, empty values or null on failure instead of throwing.",
+    "auth": {
+        "type": "none"
+    },
+    "api": {
+        "type": "none"
+    },
+    "logo_url": "https://github.com/nirholas.png",
+    "contact_email": "nirholas@users.noreply.github.com",
+    "legal_info_url": "https://github.com/nirholas/crypto-market-data-ts/blob/main/LICENSE"
+}

@@ -1,0 +1,18 @@
+{
+    "name": "crypto-market-data-ts",
+    "description": "Zero-dependency TypeScript client for CoinGecko, DeFiLlama and Fear and Greed Index data with caching, rate limiting and Edge Runtime support.",
+    "version": "1.0.0",
+    "publisher": "nirholas",
+    "repository": "https://github.com/nirholas/crypto-market-data-ts",
+    "language": "TypeScript",
+    "topics": [
+        "typescript",
+        "coingecko",
+        "defillama",
+        "cryptocurrency",
+        "market-data",
+        "fear-and-greed-index",
+        "edge-runtime",
+        "crypto-prices"
+    ]
+}

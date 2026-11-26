@@ -1,0 +1,9 @@
+/* TEAM */
+Creator: nirholas
+GitHub: https://github.com/nirholas
+
+/* SITE */
+Last update: 2026-12-10
+Language: English
+Doctype: Markdown
+Standards: TypeScript, ESM and CommonJS, vitest, tsup
